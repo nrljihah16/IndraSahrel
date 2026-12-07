@@ -1,0 +1,809 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4faff;
+    color: #263b50;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #87ceeb;
+    color: #173c56;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+
+.container {
+    width: 88%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #24658a;
+    margin-bottom: 25px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+
+.profile {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #b8e5f7;
+    display: block;
+    margin: 20px auto;
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    border: 1px solid #d5eaf5;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #2779a5;
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 18px 20px;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+
+.clock-box {
+    background-color: #e0f4ff;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 25px auto;
+    max-width: 400px;
+}
+
+#clock {
+    color: #24658a;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+#date {
+    color: #52758b;
+    margin-top: 5px;
+}
+
+
+.music-box {
+    background-color: white;
+    border: 1px solid #d5eaf5;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.music-box h3 {
+    color: #24658a;
+    margin-bottom: 10px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #4ba6d1;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #2779a5;
+}
+
+
+form {
+    background-color: white;
+    max-width: 550px;
+    padding: 25px;
+    margin: 25px auto;
+    border: 1px solid #d5eaf5;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #c5dce9;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+
+footer {
+    background-color: #87ceeb;
+    color: #173c56;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .container {
+        width: 91%;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 450px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+.hobby-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.hobby-card {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.hobby-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf7ff;
+    color: #34546b;
+}
+
+/* Header */
+header {
+    background-color: #9bd5f5;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+/* Navigation */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #d1edff;
+    padding: 15px;
+    gap: 10px;
+}
+
+.menu a {
+    display: inline-block;
+    text-decoration: none;
+    color: #34546b;
+    padding: 11px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #8cccf0;
+    color: white;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Welcome Section */
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(80, 140, 180, 0.12);
+}
+
+.profile-img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #c4e8ff;
+}
+
+.welcome-text {
+    max-width: 600px;
+}
+
+.welcome-text h2 {
+    color: #579bc4;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.welcome-text p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.read-btn {
+    display: inline-block;
+    background-color: #80c5ed;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background-color: #529ecb;
+}
+
+/* Slideshow Section */
+.slideshow-section {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.slideshow-section h2 {
+    color: #579bc4;
+    margin-bottom: 20px;
+}
+
+/* Smaller Slideshow */
+.slideshow-container {
+    max-width: 500px;
+    height: 280px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #d1edff;
+}
+
+.mySlides {
+    display: none;
+    height: 280px;
+    position: relative;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Slideshow Caption */
+.caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    font-size: 15px;
+}
+
+/* Previous and Next Buttons */
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 45%;
+    padding: 12px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    user-select: none;
+    text-decoration: none;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Slideshow Dots */
+.dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dot {
+    cursor: pointer;
+    height: 11px;
+    width: 11px;
+    margin: 0 4px;
+    background-color: #b7d9ee;
+    border-radius: 50%;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.dot:hover,
+.dot.active {
+    background-color: #579bc4;
+}
+
+/* Clock and Music Side by Side */
+.info-section {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.clock-box,
+.music-box {
+    flex: 1;
+    max-width: 350px;
+    min-width: 0;
+    padding: 25px;
+    background-color: white;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(80, 140, 180, 0.12);
+}
+
+.clock-box h3,
+.music-box h3 {
+    color: #579bc4;
+    margin-bottom: 15px;
+}
+
+#clock {
+    font-size: 30px;
+    font-weight: bold;
+    color: #579bc4;
+    margin: 15px 0;
+}
+
+#date {
+    font-size: 14px;
+    color: #7895a9;
+}
+
+.music-box p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.music-box audio {
+    width: 100%;
+    max-width: 280px;
+}
+
+/* Footer */
+footer {
+    background-color: #9bd5f5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 650px) {
+
+    .welcome-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .info-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .clock-box,
+    .music-box {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .slideshow-container {
+        max-width: 100%;
+        height: 240px;
+    }
+
+    .mySlides,
+    .mySlides img {
+        height: 240px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* ============================= */
+/* HOBBIES PAGE */
+/* ============================= */
+
+.hobby-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Hobbies Introduction */
+.hobby-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.hobby-intro h2 {
+    color: #579bc4;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.hobby-intro p {
+    color: #34546b;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Hobby Cards Layout */
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual Hobby Card */
+.hobby-card {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(80, 140, 180, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(80, 140, 180, 0.2);
+}
+
+/* Hobby Images */
+.hobby-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Hobby Text */
+.hobby-content {
+    padding: 22px;
+    text-align: center;
+}
+
+.hobby-content h2 {
+    color: #579bc4;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.hobby-content p {
+    color: #34546b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 800px) {
+    .hobby-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-card img {
+        height: 250px;
+    }
+
+    .hobby-intro h2 {
+        font-size: 24px;
+    }
+}
+
+nav {
+    background-color: #d9f0fc;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    position: relative;
+    color: #245878;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 5px 12px;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #1685b5;
+    border-radius: 50%;
+    transform: scaleX(0);
+    transition: transform 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #1685b5;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    transform: scaleX(1);
+}
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background-color: #d9f0fc;
+    padding: 12px 0;
+    white-space: nowrap;
+}
+
+.marquee p {
+    display: inline-block;
+    padding-left: 100%;
+    color: #245878;
+    font-weight: bold;
+    animation: movingText 15s linear infinite;
+}
+
+@keyframes movingText {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* FAMILY TREE */
+
+.family-tree {
+    text-align: center;
+    margin: 50px 0;
+    padding: 30px 15px;
+    background-color: #edf8ff;
+    border-radius: 15px;
+}
+
+.parents {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.family-member {
+    background: white;
+    width: 180px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid #a8d8f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.family-member img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #a8d8f0;
+    margin-bottom: 10px;
+}
+
+.family-member h3 {
+    color: #245878;
+    font-size: 16px;
+}
+
+.family-member p {
+    color: #64849b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.tree-line {
+    width: 2px;
+    height: 40px;
+    background: #80bfe0;
+    margin: auto;
+}
+
+.children {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+    .family-member {
+        width: 145px;
+    }
+
+    .family-member img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+.gallery-video {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    background-color: #dceeff;
+    transition: transform 0.3s ease;
+}
+
+.gallery-video:hover {
+    transform: scale(1.03);
+}

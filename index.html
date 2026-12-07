@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pages Of His Life</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="training.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>Pages Of His Life</h1>
+        <p>Get to know him!</p>
+    </header>
+
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="background.html">Background</a>
+    <a href="achievement.html">Achievements</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="gallery.html">Galleries</a>
+    <a href="contact.html">Contacts</a>
+</nav>
+    <div class="marquee">
+    <p>Welcome to Pages Of His Life | Celebrating My Dad's Journey, Achievements and Memories!</p>
+</div>
+
+    <main class="container">
+
+        <section class="welcome-section">
+            <img src="in%20alone%20.jpeg" alt="My Dad" class="profile-img">
+
+            <div class="welcome-text">
+                <h2>Welcome to His Diary!</h2>
+
+                <p>
+                    Welcome to my dad's personal diary website.
+                    This website shares his personal information,
+                    achievements, hobbies and unforgettable memories.
+                    It is a special space to learn more about his life,
+                    interests and the experiences that make him who he is.
+                </p>
+
+                <a href="background.html" class="read-btn">Discover More</a>
+            </div>
+        </section>
+
+        <section class="slideshow-section">
+
+            <div class="slideshow-container">
+
+                <div class="mySlides fade">
+                    <img src="running%20.jpeg" alt="Memory 1">
+                    <div class="caption">Run</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="all%20kk.jpg" alt="Memory 2">
+                    <div class="caption">My dad with his friends at Mount Kinabalu </div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="fam%20.jpeg" alt="Memory 3">
+                    <div class="caption">Naail's convocation</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="2%20kl%20.jpeg" alt="Memory 4">
+                    <div class="caption">KL </div>
+                </div>
+
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+            </div>
+
+            <div class="dots">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </section>
+
+        <section class="info-section">
+
+            <!-- Clock -->
+            <div class="clock-box">
+                <h3>Current Time</h3>
+                <div id="clock">00:00:00</div>
+                <div id="date"></div>
+            </div>
+
+            <div class="music-box">
+                <h3>His Music Corner</h3>
+                <p>Enjoy some music while exploring his diary.</p>
+
+                <audio controls>
+                    <source src="MEOVV.mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+            </div>
+
+        </section>
+
+    </main>
+   
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            document.getElementById("clock").textContent =
+                now.toLocaleTimeString();
+
+            document.getElementById("date").textContent =
+                now.toLocaleDateString("en-MY", {
+                    weekday: "long",
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric"
+                });
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+    <!-- Slideshow JavaScript -->
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+
+            if (n > slides.length) {
+                slideIndex = 1;
+            }
+
+            if (n < 1) {
+                slideIndex = slides.length;
+            }
+
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            for (i = 0; i < dots.length; i++) {
+                dots[i].classList.remove("active");
+            }
+
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].classList.add("active");
+        }
+    </script>
+    
+    <footer>
+        <p>&copy; 2026 Nurul Najihah. This website is developed to fulfill the requirement of IMD318 Introduction to Web Content Management and Design. Pages Of His Life | A Diary About My Dad</p>
+    </footer>
+
+</body>
+</html>
